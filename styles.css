@@ -1,0 +1,66 @@
+/* styles.css */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5d1de;
+  color: #333;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #cc0066;
+}
+
+#malla {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.ciclo {
+ border: 2px solid #cc3399;
+  background: #fad1df;
+  padding: 10px;
+  border-radius: 10px;
+  width: 250px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.ciclo h2 {
+  text-align: center;
+  color: #b30059;
+  margin-bottom: 10px;
+}
+
+.ramo {
+  border: 2px solid #cc3399;
+  background-color: #ffd6e8;
+  padding: 8px;
+  border-radius: 8px;
+  margin-bottom: 6px;
+  text-align: center;
+  transition: all 0.3s;
+  cursor: pointer;
+  position: relative;
+  font-size: 14px;
+  font-weight: bold;
+  color: #800040;
+}
+
+.ramo.bloqueado {
+  background-color: #f3c1d7;
+  opacity: 0.5;
+  pointer-events: none;
+  color: #999;
+}
+
+.ramo.aprobado {
+  background-color: #a980d9;        /* fondo morado claro */
+  border-color: #7a4cc0;            /* borde morado oscuro */
+  color: #4b0082;                   /* texto morado oscuro */
+  text-decoration: line-through;
+  text-decoration-color: #4b0082;   /* línea de tachado morado oscuro */
+  font-style: italic;
+}
